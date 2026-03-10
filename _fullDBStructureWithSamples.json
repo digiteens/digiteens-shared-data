@@ -1,0 +1,2348 @@
+{
+  "argomenti": {
+    "arg0": {
+      "descrizione": "Il Benessere Digitale è genericamente definito come l'impatto delle tecnologie digitali su ciò che significa vivere una vita buona per un essere umano in una società dell'informazione. Sebbene il concetto di Benessere Digitale possa essere affrontato da diverse angolazioni, esso è spesso legato alla necessità di avere una tecnologia che promuova esperienze consapevoli e ricche di significato, preservando il tempo e l'attenzione degli utenti. Al giorno d'oggi, infatti, c'è un'attenzione crescente verso le conseguenze negative legate ad un uso eccessivo della tecnologia. I ricercatori, in particolare, hanno dimostrato che l'uso eccessivo e frequente di dispositivi come lo smartphone può interferire negativamente con attività quotidiane come guidare, studiare, e lavorare. Inoltre, strumenti come i social network possono favorire lo sviluppo di comportamenti compulsivi che minano l'autonomia delle persone, al punto di creare problemi di salute mentale e di interazione sociale.",
+      "moduli": {
+        "mod1": {
+          "attivita": {
+            "att1": {
+              "descrizione": "Tramite delle domande a risposta libera si chiede agli studenti di fornire le proprie idee a proposito del Benessere Digitale. Le loro risposte, visibili come nuvola di parole, permetteranno di avviare una discussione collettiva in aula.",
+              "descrizioneStudentiComp": "Rispondi in maniera libera a queste domande sul Benessere Digitale. Quando tutti avranno risposto, potrete discuterne assieme con il docente e il resto della classe.",
+              "domande": [
+                {
+                  "testo": "Come definiresti il benessere digitale?",
+                  "tipo": "brainstorming"
+                },
+                {
+                  "testo": "Perché è importante prendersi cura del proprio benessere digitale?",
+                  "tipo": "brainstorming"
+                },
+                {
+                  "testo": "Quali abitudini possono influire negativamente sul benessere digitale?",
+                  "tipo": "brainstorming"
+                },
+                {
+                  "testo": "Quali abitudini possono influire positivamente sul benessere digitale?",
+                  "tipo": "brainstorming"
+                },
+                {
+                  "badgeOttenibili": [
+                    "b2"
+                  ],
+                  "maxscore": 0,
+                  "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+                  "minscore": 0,
+                  "punti": 15
+                }
+              ],
+              "introText": "Rispondi a queste domande liberamente usando alcune parole o frasi che rispecchiano la tua opinione.",
+              "nome": "Brainstorming sul Benessere Digitale",
+              "numQuestions": 4,
+              "teoria": "Il ~Benessere Digitale~ è l'impatto della tecnologia su una vita buona in una società informatizzata. Crescendo l'attenzione verso le ~conseguenze negative~ dell'~uso eccessivo della tecnologia~, si cerca di promuovere ~esperienze consapevoli e significative~, preservando tempo e attenzione.  L'uso frequente di smartphone può interferire con attività quotidiane come guidare e studiare. I social possono favorire comportamenti compulsivi che minano l'autonomia creando problemi di salute mentale e interazione sociale.\\n\\nVISIONE CONSIGLIATA:\\nIl documentario ~Netflix \"The Social Dilemma\"~ esplora come i social media siano |progettati per catturare l'attenzione e influenzare il comportamento|. Attraverso interviste con ex dipendenti di Facebook e Google, il film rivela |i meccanismi dell'algoritmo|, l'|impatto sulla salute mentale| e il |rischio di dipendenza digitale|. È una visione utile per comprendere l'importanza del Benessere Digitale e come costruire un rapporto più sano con la tecnologia.\\n\\nTIP E CONSIGLI:\\n- Rifletti sulle tue abitudini: la tecnologia ti aiuta o ti distrae?\\n- Aspetti chiave: equilibrio online/offline, qualità delle interazioni, gestione dell'attenzione.\\n- Non solo tempo di utilizzo: anche la qualità dell'esperienza conta.\\n- Equilibrio dinamico: usa la tecnologia per arricchire la tua vita.",
+              "tipo": "questionario"
+            },
+            "att2": {
+              "descrizione": "Gli studenti potranno compilare individualmente la Smartphone Addiction Scale nella sua versione breve. Tale questionario, validato dalla ricerca scientifica, permetterà agli studenti di comprendere il loro rapporto con il Benessere Digitale.",
+              "descrizioneStudentiComp": "Rispondi alle domande della Smartphone Addiction Scale per riflettere sul tuo rapporto con il tuo smartphone e sul tuo benessere digitale in generale.",
+              "domande": [
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Completamente in disaccordo"
+                    },
+                    {
+                      "score": 2,
+                      "testo": "In disaccordo"
+                    },
+                    {
+                      "score": 3,
+                      "testo": "Parzialmente in disaccordo"
+                    },
+                    {
+                      "score": 4,
+                      "testo": "Parzialmente d'accordo"
+                    },
+                    {
+                      "score": 5,
+                      "testo": "D'accordo"
+                    },
+                    {
+                      "score": 6,
+                      "testo": "Completamente d'accordo"
+                    }
+                  ],
+                  "testo": "Mi capita di trascurare attività pianificate a causa dell'uso dello smartphone.",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Completamente in disaccordo"
+                    },
+                    {
+                      "score": 2,
+                      "testo": "In disaccordo"
+                    },
+                    {
+                      "score": 3,
+                      "testo": "Parzialmente in disaccordo"
+                    },
+                    {
+                      "score": 4,
+                      "testo": "Parzialmente d'accordo"
+                    },
+                    {
+                      "score": 5,
+                      "testo": "D'accordo"
+                    },
+                    {
+                      "score": 6,
+                      "testo": "Completamente d'accordo"
+                    }
+                  ],
+                  "testo": "Ho difficoltà a concentrarmi in classe, mentre svolgo compiti o al lavoro a causa dell'uso dello smartphone.",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Completamente in disaccordo"
+                    },
+                    {
+                      "score": 2,
+                      "testo": "In disaccordo"
+                    },
+                    {
+                      "score": 3,
+                      "testo": "Parzialmente in disaccordo"
+                    },
+                    {
+                      "score": 4,
+                      "testo": "Parzialmente d'accordo"
+                    },
+                    {
+                      "score": 5,
+                      "testo": "D'accordo"
+                    },
+                    {
+                      "score": 6,
+                      "testo": "Completamente d'accordo"
+                    }
+                  ],
+                  "testo": "Sento dolore ai polsi o alla parte posteriore del collo mentre utilizzo lo smartphone.",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Completamente in disaccordo"
+                    },
+                    {
+                      "score": 2,
+                      "testo": "In disaccordo"
+                    },
+                    {
+                      "score": 3,
+                      "testo": "Parzialmente in disaccordo"
+                    },
+                    {
+                      "score": 4,
+                      "testo": "Parzialmente d'accordo"
+                    },
+                    {
+                      "score": 5,
+                      "testo": "D'accordo"
+                    },
+                    {
+                      "score": 6,
+                      "testo": "Completamente d'accordo"
+                    }
+                  ],
+                  "testo": "Non riuscirei a sopportare di non avere uno smartphone.",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Completamente in disaccordo"
+                    },
+                    {
+                      "score": 2,
+                      "testo": "In disaccordo"
+                    },
+                    {
+                      "score": 3,
+                      "testo": "Parzialmente in disaccordo"
+                    },
+                    {
+                      "score": 4,
+                      "testo": "Parzialmente d'accordo"
+                    },
+                    {
+                      "score": 5,
+                      "testo": "D'accordo"
+                    },
+                    {
+                      "score": 6,
+                      "testo": "Completamente d'accordo"
+                    }
+                  ],
+                  "testo": "Mi sento impaziente e irritabile quando non ho lo smartphone in mano.",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Completamente in disaccordo"
+                    },
+                    {
+                      "score": 2,
+                      "testo": "In disaccordo"
+                    },
+                    {
+                      "score": 3,
+                      "testo": "Parzialmente in disaccordo"
+                    },
+                    {
+                      "score": 4,
+                      "testo": "Parzialmente d'accordo"
+                    },
+                    {
+                      "score": 5,
+                      "testo": "D'accordo"
+                    },
+                    {
+                      "score": 6,
+                      "testo": "Completamente d'accordo"
+                    }
+                  ],
+                  "testo": "Penso spesso al mio smartphone anche quando non lo sto usando.",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Completamente in disaccordo"
+                    },
+                    {
+                      "score": 2,
+                      "testo": "In disaccordo"
+                    },
+                    {
+                      "score": 3,
+                      "testo": "Parzialmente in disaccordo"
+                    },
+                    {
+                      "score": 4,
+                      "testo": "Parzialmente d'accordo"
+                    },
+                    {
+                      "score": 5,
+                      "testo": "D'accordo"
+                    },
+                    {
+                      "score": 6,
+                      "testo": "Completamente d'accordo"
+                    }
+                  ],
+                  "testo": "Non smetterei mai di usare lo smartphone, anche se questo influisse negativamente sulla mia vita quotidiana.",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Completamente in disaccordo"
+                    },
+                    {
+                      "score": 2,
+                      "testo": "In disaccordo"
+                    },
+                    {
+                      "score": 3,
+                      "testo": "Parzialmente in disaccordo"
+                    },
+                    {
+                      "score": 4,
+                      "testo": "Parzialmente d'accordo"
+                    },
+                    {
+                      "score": 5,
+                      "testo": "D'accordo"
+                    },
+                    {
+                      "score": 6,
+                      "testo": "Completamente d'accordo"
+                    }
+                  ],
+                  "testo": "Uso lo smartphone per un tempo più lungo di quanto avessi intenzione.",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Completamente in disaccordo"
+                    },
+                    {
+                      "score": 2,
+                      "testo": "In disaccordo"
+                    },
+                    {
+                      "score": 3,
+                      "testo": "Parzialmente in disaccordo"
+                    },
+                    {
+                      "score": 4,
+                      "testo": "Parzialmente d'accordo"
+                    },
+                    {
+                      "score": 5,
+                      "testo": "D'accordo"
+                    },
+                    {
+                      "score": 6,
+                      "testo": "Completamente d'accordo"
+                    }
+                  ],
+                  "testo": "Le persone intorno a me mi dicono che uso troppo lo smartphone.",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Completamente in disaccordo"
+                    },
+                    {
+                      "score": 2,
+                      "testo": "In disaccordo"
+                    },
+                    {
+                      "score": 3,
+                      "testo": "Parzialmente in disaccordo"
+                    },
+                    {
+                      "score": 4,
+                      "testo": "Parzialmente d'accordo"
+                    },
+                    {
+                      "score": 5,
+                      "testo": "D'accordo"
+                    },
+                    {
+                      "score": 6,
+                      "testo": "Completamente d'accordo"
+                    }
+                  ],
+                  "testo": "Mi sento stanco e mi manca il sonno a causa dell'uso eccessivo dello smartphone.",
+                  "tipo": "chiusa"
+                },
+                {
+                  "maxscore": 60,
+                  "message": "Il tuo uso dello smartphone sembra influenzare in modo marcato le tue attività: valuta strategie concrete di riduzione e, se serve, chiedi supporto per riequilibrare le tue abitudini.",
+                  "minscore": 51,
+                  "punti": 10
+                },
+                {
+                  "maxscore": 50,
+                  "message": "Mostri alcuni segnali di uso eccessivo: impegnati a stabilire pause regolari e momenti senza smartphone per migliorare il tuo benessere digitale.",
+                  "minscore": 36,
+                  "punti": 10
+                },
+                {
+                  "maxscore": 35,
+                  "message": "Il tuo uso appare generalmente adeguato, prova però a monitorare i momenti di utilizzo superfluo per consolidare un migliore autocontrollo.",
+                  "minscore": 21,
+                  "punti": 10
+                },
+                {
+                  "badgeOttenibili": [
+                    "b2"
+                  ],
+                  "maxscore": 20,
+                  "message": "Mostri un buon equilibrio nell'uso dello smartphone: continua così e mantieni le tue abitudini positive.",
+                  "minscore": 10,
+                  "punti": 15
+                }
+              ],
+              "introText": "Quanto ti trovi d'accordo con le seguenti affermazioni? Cerca di rispondere in maniera onesta riflettendo sul tuo rapporto con lo smartphone.",
+              "nome": "Smartphone Addiction Scale",
+              "numQuestions": 10,
+              "teoria": "Il ~Benessere Digitale~ è l'impatto della tecnologia su una vita buona in una società informatizzata. Crescendo l'attenzione verso le ~conseguenze negative~ dell'~uso eccessivo della tecnologia~, si cerca di promuovere ~esperienze consapevoli e significative~, preservando tempo e attenzione.  L'uso frequente di smartphone può interferire con attività quotidiane come guidare e studiare. I social possono favorire comportamenti compulsivi che minano l'autonomia creando problemi di salute mentale e interazione sociale.\\n\\nVISIONE CONSIGLIATA:\\nIl documentario ~Netflix \"The Social Dilemma\"~ esplora come i social media siano |progettati per catturare l'attenzione e influenzare il comportamento|. Attraverso interviste con ex dipendenti di Facebook e Google, il film rivela |i meccanismi dell'algoritmo|, l'|impatto sulla salute mentale| e il |rischio di dipendenza digitale|. È una visione utile per comprendere l'importanza del Benessere Digitale e come costruire un rapporto più sano con la tecnologia.\\n\\nTIP E CONSIGLI:\\n- Rifletti sulle tue abitudini: la tecnologia ti aiuta o ti distrae?\\n- Aspetti chiave: equilibrio online/offline, qualità delle interazioni, gestione dell'attenzione.\\n- Non solo tempo di utilizzo: anche la qualità dell'esperienza conta.\\n- Equilibrio dinamico: usa la tecnologia per arricchire la tua vita.",
+              "tipo": "questionario"
+            },
+            "att3": {
+              "descrizione": "Questo quiz introduttivo con domande a risposta chiusa serve a misurare la comprensione del benessere digitale da parte degli studenti.",
+              "descrizioneStudentiComp": "Quanto ne sai di benessere digitale? Rispondi a queste domande per scoprirlo.",
+              "domande": [
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "L'uso equilibrato della tecnologia per migliorare la qualità della vita."
+                    },
+                    {
+                      "score": 0,
+                      "testo": "Evitare completamente la tecnologia."
+                    },
+                    {
+                      "score": 0,
+                      "testo": "Utilizzare solo social media e giochi online."
+                    },
+                    {
+                      "score": 0,
+                      "testo": "Usare il telefono solo per studiare."
+                    }
+                  ],
+                  "testo": "Come definiresti il benessere digitale?",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 0,
+                      "testo": "Stabilire pause regolari durante l'uso dello schermo."
+                    },
+                    {
+                      "score": 1,
+                      "testo": "Usare dispositivi fino a tarda notte."
+                    },
+                    {
+                      "score": 0,
+                      "testo": "Attivare la modalità \"non disturbare\" durante lo studio."
+                    },
+                    {
+                      "score": 0,
+                      "testo": "Limitare le notifiche dei social."
+                    }
+                  ],
+                  "testo": "Che cosa può portare a uno scarso Benessere Digitale?",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 1,
+                      "testo": "Per evitare problemi fisici e psicologici legati all'uso eccessivo della tecnologia."
+                    },
+                    {
+                      "score": 0,
+                      "testo": "Per aumentare il numero di follower sui social."
+                    },
+                    {
+                      "score": 0,
+                      "testo": "Per diventare esperti di dispositivi tecnologici."
+                    },
+                    {
+                      "score": 0,
+                      "testo": "Per usare i dispositivi senza limiti."
+                    }
+                  ],
+                  "testo": "Perché è importante prendersi cura del proprio Benessere Digitale?",
+                  "tipo": "chiusa"
+                },
+                {
+                  "opzioni": [
+                    {
+                      "score": 0,
+                      "testo": "Utilizzare il telefono senza limiti."
+                    },
+                    {
+                      "score": 0,
+                      "testo": "Condividere ogni dettaglio della propria vita sui social."
+                    },
+                    {
+                      "score": 1,
+                      "testo": "Utilizzare il telefono con consapevolezza."
+                    },
+                    {
+                      "score": 0,
+                      "testo": "Tenere il telefono sempre acceso."
+                    }
+                  ],
+                  "testo": "Quale pratica contribuisce a un buon Benessere Digitale?",
+                  "tipo": "chiusa"
+                },
+                {
+                  "badgeOttenibili": [
+                    "b2"
+                  ],
+                  "maxscore": 4,
+                  "message": "Hai dato tutte le risposte giuste! Si vede che di benessere digitale ne sai davvero tanto. Continua così!",
+                  "minscore": 4,
+                  "punti": 15
+                },
+                {
+                  "maxscore": 3,
+                  "message": "Non sei riuscito a rispondere correttamente a tutte le domande! Cerca di riflettere sul significato di benessere digitale e su come migliorare il tuo rapporto con la tecnologia.",
+                  "minscore": 0,
+                  "punti": 10
+                }
+              ],
+              "introText": "Cerca di rispondere correttamente alle prossime domande per dimostrare di saperne sul benessere digitale!",
+              "nome": "Quiz sul Benessere Digitale",
+              "numQuestions": 4,
+              "teoria": "Il ~Benessere Digitale~ è l'impatto della tecnologia su una vita buona in una società informatizzata. Crescendo l'attenzione verso le ~conseguenze negative~ dell'~uso eccessivo della tecnologia~, si cerca di promuovere ~esperienze consapevoli e significative~, preservando tempo e attenzione.  L'uso frequente di smartphone può interferire con attività quotidiane come guidare e studiare. I social possono favorire comportamenti compulsivi che minano l'autonomia creando problemi di salute mentale e interazione sociale.\\n\\nVISIONE CONSIGLIATA:\\nIl documentario ~Netflix \"The Social Dilemma\"~ esplora come i social media siano |progettati per catturare l'attenzione e influenzare il comportamento|. Attraverso interviste con ex dipendenti di Facebook e Google, il film rivela |i meccanismi dell'algoritmo|, l'|impatto sulla salute mentale| e il |rischio di dipendenza digitale|. È una visione utile per comprendere l'importanza del Benessere Digitale e come costruire un rapporto più sano con la tecnologia.\\n\\nTIP E CONSIGLI:\\n- Rifletti sulle tue abitudini: la tecnologia ti aiuta o ti distrae?\\n- Aspetti chiave: equilibrio online/offline, qualità delle interazioni, gestione dell'attenzione.\\n- Non solo tempo di utilizzo: anche la qualità dell'esperienza conta.\\n- Equilibrio dinamico: usa la tecnologia per arricchire la tua vita.",
+              "tipo": "quiz"
+            }
+          },
+          "descrizione": "Per poter capire come migliorare il proprio Benessere Digitale, bisogna prima capire cos'è. Tramite questo modulo, gli studenti potranno apprendere che il Benessere Digitale si riferisce all'influenza delle tecnologie digitali sul concetto di una vita soddisfacente per gli individui all'interno di una società basata sull'informazione. Il Benessere Digitale dovrebbe dunque bilanciare i costi e i benefici dell'uso della tecnologia digitale, tenendo in considerazione il contesto di utilizzo, i numerosi dispositivi digitali a cui abbiamo oggigiorno accesso, e le differenze individuali. ",
+          "nome": "Definizione di \"Benessere Digitale\"",
+          "switchCompCollab": false
+        },
+        "mod2": {
+          "attivita": {
+            "att1": {
+              "descrizione": "Prima della conclusione dell'attività, gli studenti potranno spuntare i buoni comportamenti che riescono a seguire tra quelli presenti. Nella versione competitiva dovranno cercare di completarli individualmente, invece in quella cooperativa dovranno tutti assieme cercare di raggiungere tutti gli obiettivi.",
+              "descrizioneStudentiComp": "Cerca di completare tutti questi obiettivi di benessere digitale. Riuscirai a completarne più degli altri?",
+              "descrizioneStudentiCoop": "In questa attività dovrete collaborare tra compagni e cercare di raggiungere tutti gli obiettivi. Solo se tutti assieme completerete tutti gli obiettivi supererete la sfida!",
+              "domande": [
+                {
+                  "id": 0,
+                  "testo": "Routine mattutina: Evita l'uso del telefono o altri dispositivi subito dopo il risveglio."
+                },
+                {
+                  "id": 1,
+                  "testo": "Routine serale: Spegni i dispositivi digitali un po' prima di andare a dormire."
+                },
+                {
+                  "id": 2,
+                  "testo": "Lettura analogica: Leggi un libro o una rivista cartacea."
+                },
+                {
+                  "id": 3,
+                  "testo": "Dispositivi al minimo: Riduci il tempo trascorso sui social di almeno 30 minuti rispetto al giorno precedente."
+                },
+                {
+                  "id": 4,
+                  "testo": "Spazio senza schermi: Crea una zona della casa (o della tua stanza) dove i dispositivi digitali non sono ammessi."
+                },
+                {
+                  "id": 5,
+                  "testo": "Offline con gli amici: Organizza un'attività con amici senza usare i telefoni o altri dispositivi."
+                },
+                {
+                  "id": 6,
+                  "testo": "Ascolto attivo: Durante una conversazione, metti via il telefono e dedica piena attenzione all'interlocutore."
+                },
+                {
+                  "id": 7,
+                  "testo": "Consapevolezza sociale: Parla con un amico o un familiare di un'abitudine digitale che vorresti migliorare."
+                },
+                {
+                  "id": 8,
+                  "testo": "Camminata senza tecnologia: Fai una passeggiata all'aperto senza portare con te il telefono (o tenendolo in modalità aereo)."
+                },
+                {
+                  "id": 9,
+                  "testo": "Attività creativa: Dedica almeno un'ora a un'attività creativa (disegno, scrittura, musica, artigianato) senza usare dispositivi."
+                },
+                {
+                  "id": 10,
+                  "testo": "Esplora un hobby nuovo: Prova qualcosa di nuovo che non richieda l'uso della tecnologia."
+                },
+                {
+                  "id": 11,
+                  "testo": "Pausa consapevole: Prenditi 5 minuti per meditare o rilassarti senza tecnologia."
+                },
+                {
+                  "id": 12,
+                  "testo": "Pasto consapevole: Condividi un pasto con qualcuno senza guardare lo schermo."
+                },
+                {
+                  "id": 13,
+                  "testo": "Postura consapevole: Durante l'uso del telefono o del computer, controlla la postura e fai una pausa per allungarti ogni 30 minuti."
+                }
+              ],
+              "introText": "Fino al termine dell'attività potrai aprire la lista di obiettivi in qualsiasi momento. Segna quelli che hai raggiunto e ricordati di salvare! Soltanto alla fine dell'attività potrai vedere i risultati della classe.",
+              "nome": "Bingo sul Benessere Digitale",
+              "teoria": "La ~tecnologia persuasiva~ è progettata per ~alterare i comportamenti~ grazie all'|influenza sociale|. Definita da ~B. J. Fogg~ |(Stanford)|, mirava a incoraggiare |scelte positive|, come smettere di fumare o sviluppare abitudini sane. Con l'~economia dell'attenzione~, viene sfruttata per intrappolare gli utenti. Le piattaforme massimizzano il tempo di utilizzo sfruttando |vulnerabilità psicologiche|. Questo obiettivo |favorisce il business| e non è allineato con il Benessere Digitale.\\n\\nAttention-Capture Damaging Patterns\\nMolte interfacce utilizzano |schemi ripetitivi| chiamati Attention-Capture Damaging Patterns: strategie che ~sfruttano meccanismi psicologici~ portandoci a perdere il controllo sul tempo online, abbandonare obiettivi iniziali e provare frustrazione. Alcuni esempi sono: ~scrolling infinito~, feed senza fine; ~notifiche irresistibili~, colori, suoni e vibrazioni che creano urgenza; ~ricompense variabili~, contenuti imprevedibili alimentano la compulsività; ~auto-play~, l'inizio del prossimo episodio impedisce di fermarsi.\\n\\nLETTURA CONSIGLIATA:\\n~\"Irresistibile\" di Adam Alter~ analizza come la tecnologia, dai social media ai videogiochi, sia progettata per catturare attenzione e ~creare dipendenza~. Alter, esperto di psicologia e marketing, spiega i meccanismi che spingono a |controllare continuamente il telefono| o |guardare \"ancora un episodio\"|. Con esempi concreti e semplici, il libro aiuta a riconoscere questi schemi e trovare ~strategie per un uso consapevole~ della tecnologia.\\n\\nTIP E CONSIGLI:\\n- Consapevolezza: sapere come funzionano le tecnologie ti aiuta a resistere.\\n- Disattiva notifiche: ricevi solo interruzioni necessarie.\\n- Evita stimoli negativi: sostituisci app per perdere tempo con attività costruttive.\\n- \"Pause digitali\": per capire il tuo uso della tecnologia.",
+              "tipo": "bingo"
+            },
+            "att2": {
+              "descrizione": "Questo gioco basato su scenari offre una narrazione coinvolgente in cui gli studenti possono dare forma alla propria storia con le scelte che fanno. Gli scenari in formato testuale e grafico chiedono agli studenti di impersonificare un loro coetaneo e compiere delle scelte relative ai seguenti argomenti: distrazioni digitali vs. responsabilità; conseguenze del sovrautilizzo della tecnologia; processo decisionale e gestione del tempo; dinamiche sociali e galateo digitale; influenza dei pari e pressione sociale; riflessione e consapevolezza di sé. Nella versione collaborativa il risultato finale dipenderà dalle scelte prese da tutta la classe, mentre nella versione competitiva gli studenti potranno confrontare i propri risultati individuali.",
+              "descrizioneStudentiComp": "Compi le tue scelte in questa storia interattiva, immedesimati e vai avanti! Poi potrai confrontare il tuo risultato con quello dei compagni.",
+              "descrizioneStudentiCoop": "Compi le tue scelte in questa storia interattiva, immedesimati e vai avanti! Il risultato finale dipenderà dalle scelte fatte da tutta la classe.",
+              "introText": "In questa attività affronterai un breve gioco in cui potrai scegliere tu come far andare avanti la storia. Prova a immedesimarti e decidi con attenzione perché poi non potrai cambiare idea!",
+              "nome": "Avventura sul Benessere Digitale",
+              "numQuestions": 6,
+              "stages": [
+                {
+                  "answers": [
+                    {
+                      "id": 1,
+                      "img": "storytelling/0opt0img.jpg",
+                      "next": 2,
+                      "score": 1,
+                      "text": "Ignori le notifiche e vai a fare colazione e a prepararti."
+                    },
+                    {
+                      "id": 2,
+                      "img": "storytelling/0opt1img.jpg",
+                      "next": 1,
+                      "score": -1,
+                      "text": "Apri i messaggi e rispondi."
+                    }
+                  ],
+                  "img": "storytelling/0msg.jpg",
+                  "question": "Sul tuo telefono suona la sveglia. È lunedì mattina, prendi in mano il telefono per spegnere la sveglia. Vedi alcune notifiche di messaggi:",
+                  "sound": "https://cdn.freesound.org/previews/259/259537_822037-lq.mp3",
+                  "vibr": true
+                },
+                {
+                  "answers": [
+                    {
+                      "id": 1,
+                      "img": "storytelling/1opt0msg.jpg",
+                      "msg": "Oh no! Ti sei distratt* e si è fatto MOLTO tardi! Meglio sbrigarsi!",
+                      "msgimg": "storytelling/1post.jpg",
+                      "next": 2,
+                      "score": -2,
+                      "text": "Apri TikTok per dare un'occhiata."
+                    },
+                    {
+                      "id": 2,
+                      "img": "storytelling/1opt1msg.jpg",
+                      "msg": "Oh no! Si è fatto tardi. Meglio sbrigarsi!",
+                      "msgimg": "storytelling/1post.jpg",
+                      "next": 2,
+                      "score": 0,
+                      "text": "Ignori le notifiche e vai a fare colazione e a prepararti."
+                    }
+                  ],
+                  "img": "storytelling/1msg.jpg",
+                  "question": "Mentre rispondi ai messaggi arriva un'altra notifica. C'è un nuovo TikTok da guardare che sicuramente ti interesserà!",
+                  "sound": "https://cdn.freesound.org/previews/714/714568_6142149-lq.mp3",
+                  "vibr": true
+                },
+                {
+                  "answers": [
+                    {
+                      "id": 1,
+                      "img": "storytelling/2opt0img.jpg",
+                      "msg": "Te ne stai per i fatti tuoi fin quando non arrivi in classe.",
+                      "msgimg": "storytelling/2opt0post.jpg",
+                      "msgsound": "https://cdn.freesound.org/previews/369/369814_6777811-lq.mp3",
+                      "next": 4,
+                      "score": -2,
+                      "text": "Metti gli auricolari e te ne stai sulle tue ad ascoltare musica e guardare i social. Di mattina presto hai troppo sonno per interagire con gli altri!"
+                    },
+                    {
+                      "id": 2,
+                      "img": "storytelling/2opt1img.jpg",
+                      "next": 3,
+                      "score": 1,
+                      "text": "Vai a salutare gli altri ragazzi per chiacchierare e stare un po' assieme."
+                    }
+                  ],
+                  "img": "storytelling/2img.jpg",
+                  "question": "Finalmente sei pront* per uscire! Vai alla fermata ad aspettare il bus che ti porterà a scuola. Vedi alcuni ragazzi che conosci che aspettano alla fermata.",
+                  "sound": "https://cdn.freesound.org/previews/150/150965_1339744-lq.mp3"
+                },
+                {
+                  "answers": [
+                    {
+                      "id": 1,
+                      "img": "storytelling/3opt0img.jpg",
+                      "next": 4,
+                      "score": 1,
+                      "text": "Racconti di cosa hai fatto nel weekend e chiedi com'è andato il loro."
+                    },
+                    {
+                      "id": 2,
+                      "img": "storytelling/3opt1img.jpg",
+                      "next": 4,
+                      "score": -1,
+                      "text": "Guardate insieme dei meme divertenti e ogni tanto li commentate."
+                    }
+                  ],
+                  "img": "storytelling/3img.jpg",
+                  "question": "Chiacchierate fin quando non arriva il bus. Poi salite tutti assieme e trovate uno spazio in cui stare vicini durante il tragitto.",
+                  "sound": "https://cdn.freesound.org/previews/480/480757_2524442-lq.mp3"
+                },
+                {
+                  "answers": [
+                    {
+                      "id": 1,
+                      "img": "storytelling/4opt0img.jpg",
+                      "next": 5,
+                      "score": 1,
+                      "text": "Spegni il telefono o lo metti in silenzioso prima di posarlo nello zaino."
+                    },
+                    {
+                      "id": 2,
+                      "img": "storytelling/4opt1img.jpg",
+                      "msg": "Ti sei distratto un po' con il telefono, dovrai studiare di più nel pomeriggio per recuperare quello che non hai capito in classe.",
+                      "msgimg": "storytelling/4opt1post.jpg",
+                      "msgvibr": true,
+                      "next": 5,
+                      "score": -1,
+                      "text": "Metti il telefono in tasca con la vibrazione attiva."
+                    },
+                    {
+                      "id": 3,
+                      "img": "storytelling/4opt2img.jpg",
+                      "msg": "Arriva un suono di notifica e vieni rimproverato dall'insegnante! Ti sei anche distratto con il telefono e adesso farai fatica a recuperare prima del compito in classe.",
+                      "msgimg": "storytelling/4opt2post.jpg",
+                      "msgsound": "https://cdn.freesound.org/previews/665/665178_10887264-lq.mp3",
+                      "msgvibr": true,
+                      "next": 5,
+                      "score": -3,
+                      "text": "Tieni il telefono poggiato sul banco e nascosto dietro al portapenne."
+                    }
+                  ],
+                  "img": "storytelling/4img.png",
+                  "question": "Sei in classe. Ti siedi al tuo posto e prendi dallo zaino tutto l'occorrente per la lezione che ti attende. L'insegnante sta per cominciare a spiegare un nuovo argomento!",
+                  "sound": "https://cdn.freesound.org/previews/378/378394_7020630-lq.mp3"
+                },
+                {
+                  "answers": [
+                    {
+                      "id": 1,
+                      "img": "storytelling/5opt0img.jpg",
+                      "next": 6,
+                      "score": 1,
+                      "text": "Passi la ricreazione a scherzare con i tuoi compagni."
+                    },
+                    {
+                      "id": 2,
+                      "img": "storytelling/5opt1img.jpg",
+                      "next": 6,
+                      "score": -2,
+                      "text": "Passi la ricreazione sui social."
+                    }
+                  ],
+                  "img": "storytelling/5img.jpg",
+                  "question": "Finalmente c'è la ricreazione! Ci voleva una pausa dopo queste ore stancanti.",
+                  "sound": "https://cdn.freesound.org/previews/378/378394_7020630-lq.mp3"
+                },
+                {
+                  "badgeOttenibili": [
+                    "b2"
+                  ],
+                  "description": "Sempre o quasi sempre fai in modo che il tuo smartphone non ti danneggi. Nella tua vita di tutti i giorni probabilmente riuscirai a socializzare con gli altri, evitare di usare lo smartphone nelle situazioni che lo richiedono, avere un buon ritmo del sonno e resistere a sessioni troppo lunghe di scrolling compulsivo.",
+                  "img": "storytelling/6img.jpg",
+                  "maxscore": 5,
+                  "minscore": 0,
+                  "punti": 15,
+                  "result": "Complimenti! Hai un rapporto molto sano con la tecnologia: sai come e quando usarla!",
+                  "suggestion": "Continua così! Sei sulla buona strada! Ricorda che le tue buone abitudini contribuiscono a farti vivere meglio!"
+                },
+                {
+                  "description": "In alcuni casi fai in modo che il tuo smartphone non ti danneggi. Nella tua vita di tutti i giorni potrebbe essere impegnativo socializzare con gli altri, evitare di usare lo smartphone nelle situazioni che lo richiedono, avere un buon ritmo del sonno e resistere a sessioni troppo lunghe di scrolling compulsivo.",
+                  "img": "storytelling/7img.jpg",
+                  "maxscore": -1,
+                  "minscore": -5,
+                  "punti": 10,
+                  "result": "Bene ma non benissimo! Hai un rapporto discreto con la tecnologia: a volte sai regolarti!",
+                  "suggestion": "Si può fare di meglio! Basta un piccolo sforzo! Con piccoli accorgimenti sentirai davvero la differenza!"
+                },
+                {
+                  "description": "Spesso lasci che il tuo smartphone ti danneggi. Nella tua vita di tutti i giorni potresti fare molta fatica a socializzare con gli altri, evitare di usare lo smartphone nelle situazioni che lo richiedono, avere un buon ritmo del sonno e resistere a sessioni troppo lunghe di scrolling compulsivo.",
+                  "img": "storytelling/8img.jpg",
+                  "maxscore": -6,
+                  "minscore": -10,
+                  "punti": 10,
+                  "result": "Oh no! Il tuo rapporto con la tecnologia lascia a desiderare: sapersi regolare è importante!",
+                  "suggestion": "Serve un cambiamento! Non è troppo tardi! Prova a cambiare le tue abitudini e ti sorprenderai a vedere i miglioramenti!"
+                }
+              ],
+              "teoria": "La ~tecnologia persuasiva~ è progettata per ~alterare i comportamenti~ grazie all'|influenza sociale|. Definita da ~B. J. Fogg~ |(Stanford)|, mirava a incoraggiare |scelte positive|, come smettere di fumare o sviluppare abitudini sane. Con l'~economia dell'attenzione~, viene sfruttata per intrappolare gli utenti. Le piattaforme massimizzano il tempo di utilizzo sfruttando |vulnerabilità psicologiche|. Questo obiettivo |favorisce il business| e non è allineato con il Benessere Digitale.\\n\\nAttention-Capture Damaging Patterns\\nMolte interfacce utilizzano |schemi ripetitivi| chiamati Attention-Capture Damaging Patterns: strategie che ~sfruttano meccanismi psicologici~ portandoci a perdere il controllo sul tempo online, abbandonare obiettivi iniziali e provare frustrazione. Alcuni esempi sono: ~scrolling infinito~, feed senza fine; ~notifiche irresistibili~, colori, suoni e vibrazioni che creano urgenza; ~ricompense variabili~, contenuti imprevedibili alimentano la compulsività; ~auto-play~, l'inizio del prossimo episodio impedisce di fermarsi.\\n\\nLETTURA CONSIGLIATA:\\n~\"Irresistibile\" di Adam Alter~ analizza come la tecnologia, dai social media ai videogiochi, sia progettata per catturare attenzione e ~creare dipendenza~. Alter, esperto di psicologia e marketing, spiega i meccanismi che spingono a |controllare continuamente il telefono| o |guardare \"ancora un episodio\"|. Con esempi concreti e semplici, il libro aiuta a riconoscere questi schemi e trovare ~strategie per un uso consapevole~ della tecnologia.\\n\\nTIP E CONSIGLI:\\n- Consapevolezza: sapere come funzionano le tecnologie ti aiuta a resistere.\\n- Disattiva notifiche: ricevi solo interruzioni necessarie.\\n- Evita stimoli negativi: sostituisci app per perdere tempo con attività costruttive.\\n- \"Pause digitali\": per capire il tuo uso della tecnologia.",
+              "tipo": "storytelling"
+            }
+          },
+          "descrizione": "La Consapevolezza Tecnologica rappresenta un elemento fondamentale nel rapporto quoridiano con i dispositivi digitali. Questo modulo propone di guidare gli utenti verso una maggiore conoscenza e comprensione delle proprie abitudini nell'utilizzo dello smartphone e delle tecnologie connesse. Attraverso un percorso di scoperta, gli utenti saranno accompagnati nell'esplorazione dei propri comportamenti e nell'identificazione dei diversi pattern di interazione con i dispositivi.",
+          "nome": "Esplorare le abitudini digitali",
+          "switchCompCollab": true
+        },
+        "mod3": {
+          "attivita": {
+            "att1": {
+              "descrizione": "Durante tutti i giorni in cui questa attività è in corso, gli studenti potranno compilare un piccolo diario in cui annotano il proprio utilizzo dello smartphone e riflettono su come si sono sentiti. Ciò può aiutarli a tenere traccia del loro rapporto con lo smartphone spingendo a una presa di coscienza e al miglioramento.",
+              "descrizioneStudentiComp": "Ogni giorno potrai rispondere ad alcune domande per aiutarti a tenere traccia del tuo utilizzo dello smartphone e di come ti sei sentito, in questo modo potrai riflettere sul tuo rapporto con esso.",
+              "domande": [
+                {
+                  "testo": "Quale social hai usato di più?",
+                  "tipo": "aperta"
+                },
+                {
+                  "testo": "Quanto tempo hai passato su di esso?",
+                  "tipo": "aperta"
+                },
+                {
+                  "testo": "Cosa è successo mentre lo usavi (notifiche, interazioni, ecc.)?",
+                  "tipo": "aperta"
+                },
+                {
+                  "testo": "Come ti sei sentito durante e dopo l'uso?",
+                  "tipo": "aperta"
+                },
+                {
+                  "message": "Grazie per aver compilato il diario! Ti ha aiutato a riflettere e tenere traccia del tuo uso dello smartphone? Ritorna domani per compilarlo di nuovo.",
+                  "punti": 15
+                }
+              ],
+              "introText": "Compila il diario ogni sera sinceramente. Prendi nota anche di dettagli apparentemente insignificanti (\"ho scrollato senza pensare\", ...). Utilizza gli strumenti di benessere digitale presenti sul tuo telefono: Benessere Digitale (Android) o Tempo di utilizzo (iOS).",
+              "nome": "Riflessione giornaliera sull'uso dello smartphone",
+              "numQuestions": 4,
+              "teoria": "Il Benessere Digitale riguarda non solo il tempo online, ma anche ~qualità~ e ~significato~ delle esperienze digitali. Un ecosistema sano dovrebbe |stimolare interazioni positive|, |personalizzazione| e |autonomia| degli utenti.\\nMolte piattaforme sono progettate per ~mantenere alta l'attenzione e incoraggiare uso prolungato~, rendendo |difficile| staccarsi. Questo porta a uso eccessivo con effetti negativi su salute mentale, produttività e relazioni sociali.\\n\\nQuando l'uso della tecnologia diventa un problema?\\nL'uso intenso di dispositivi digitali può diventare dipendenza se caratterizzata da:\\n- ~difficoltà nel controllare il tempo online~;\\n- ~uso compulsivo~ che interferisce con attività importanti;\\n- ~ansia o irritabilità~ quando lontani dallo smartphone;\\n- ~impatto negativo~ su sonno, concentrazione e relazioni.\\n\\nLETTURA CONSIGLIATA:\\nIl ~Ledger of Harms~ è un progetto del |Center for Humane Technology| che raccoglie ricerche e dati sugli effetti negativi della tecnologia a livello individuale, sociale e globale. È uno strumento utile per comprendere meglio come l'uso digitale possa influenzare il nostro benessere. Puoi esplorarlo online per vedere le diverse categorie di impatti e le prove scientifiche associate.\\n\\nTIP E CONSIGLI:\\n- Self-monitoring: usa |Benessere Digitale| o |Tempo di Utilizzo|.\\n- Self-control: stabilisci limiti di tempo e usa timer per aiutarti.\\n- Riduci le notifiche: disattiva quelle non essenziali.\\n- Digital detox: Fai pause senza tecnologia durante la giornata.\\n- Rifletti: il tempo online ti sta arricchendo?",
+              "tipo": "riflessionegiornaliera"
+            },
+            "att2": {
+              "descrizione": "In questa attività, ispirata alla famosa applicazione Forest, gli studenti potranno avviare dei timer. Ognuno servirà a far crescere un albero. Se riusciranno a non usare il telefono fino allo scadere del timer avranno un albero rigoglioso da aggiungere alla foresta, se no il loro albero seccherà. Gli studenti possono impiegare questo tempo senza smartphone per concentrarsi su altre attività come lo studio o la lettura. Nella versione competitiva il loro obiettivo sarà quello di avere la foresta più rigogliosa confrontandosi con i compagni. Invece nella versione collaborativa potranno contribuire a una foresta unica di tutta la classe e cooperare per renderla rigogliosa.",
+              "descrizioneStudentiComp": "Usa il tuo tempo senza smartphone per far crescere degli alberi. Cerca di avere una foresta più rigogliosa di quelle dei tuoi compagni!",
+              "descrizioneStudentiCoop": "Usa il tuo tempo senza smartphone per far crescere degli alberi. Collabora con i tuoi compagni per avere una foresta rigogliosa e piena di alberi.",
+              "introText": "Avvia un timer e fai crescere un albero. Ma ATTENTO: non bloccare il telefono e non chiudere l'applicazione, aspetta che il timer scada, solo così il tuo albero non seccherà!",
+              "nome": "Concentrati e fai crescere una foresta",
+              "teoria": "Il Benessere Digitale riguarda non solo il tempo online, ma anche ~qualità~ e ~significato~ delle esperienze digitali. Un ecosistema sano dovrebbe |stimolare interazioni positive|, |personalizzazione| e |autonomia| degli utenti.\\nMolte piattaforme sono progettate per ~mantenere alta l'attenzione e incoraggiare uso prolungato~, rendendo |difficile| staccarsi. Questo porta a uso eccessivo con effetti negativi su salute mentale, produttività e relazioni sociali.\\n\\nQuando l'uso della tecnologia diventa un problema?\\nL'uso intenso di dispositivi digitali può diventare dipendenza se caratterizzata da:\\n- ~difficoltà nel controllare il tempo online~;\\n- ~uso compulsivo~ che interferisce con attività importanti;\\n- ~ansia o irritabilità~ quando lontani dallo smartphone;\\n- ~impatto negativo~ su sonno, concentrazione e relazioni.\\n\\nLETTURA CONSIGLIATA:\\nIl ~Ledger of Harms~ è un progetto del |Center for Humane Technology| che raccoglie ricerche e dati sugli effetti negativi della tecnologia a livello individuale, sociale e globale. È uno strumento utile per comprendere meglio come l'uso digitale possa influenzare il nostro benessere. Puoi esplorarlo online per vedere le diverse categorie di impatti e le prove scientifiche associate.\\n\\nTIP E CONSIGLI:\\n- Self-monitoring: usa |Benessere Digitale| o |Tempo di Utilizzo|.\\n- Self-control: stabilisci limiti di tempo e usa timer per aiutarti.\\n- Riduci le notifiche: disattiva quelle non essenziali.\\n- Digital detox: fai pause senza tecnologia durante la giornata.\\n- Rifletti: il tempo online ti sta arricchendo?",
+              "tipo": "forest"
+            }
+          },
+          "descrizione": "In questo modulo si approfondiranno auto-controllo (self-control) e auto-monitoraggio (self-monitoring), concetti chiave nell'ambito dell'utilizzo responsabile della tecnologia. Il self-control si riferisce alla capacità di regolare le proprie azioni, emozioni e pensieri in modo da perseguire obiettivi a lungo termine, anche quando ci sono tentazioni immediate o distrazioni. Nel contesto della tecnologia, il self-control implica la capacità di gestire il tempo trascorso online, limitare l'accesso a contenuti dannosi o poco produttivi e mantenere un equilibrio sano tra l'uso digitale e le attività offline. D'altra parte, il self-monitoring riguarda la consapevolezza e l'osservazione attenta del proprio comportamento, delle abitudini e degli effetti derivanti dall'utilizzo della tecnologia. Questo coinvolge il monitoraggio dell'uso delle app, dei siti web visitati e delle interazioni online per valutare se siano in linea con gli obiettivi personali e il benessere generale. Il self-monitoring aiuta a identificare eventuali problemi legati all'uso eccessivo della tecnologia o a comportamenti non desiderati, consentendo così di apportare eventuali correzioni o modifiche per migliorare la propria esperienza digitale.",
+          "nome": "Riflettere e migliorare le proprie abitudini",
+          "switchCompCollab": true
+        }
+      },
+      "nome": "Capire il Benessere Digitale"
+    }
+  },
+  "badge": {
+    "b1": {
+      "fantasy": {
+        "descrizione": "Hai compiuto il primo passo verso l'epica leggenda!",
+        "titolo": "Apprendista del Regno"
+      },
+      "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473454.png",
+      "iconBW": "https://cdn-icons-png.flaticon.com/512/4473/4473474.png",
+      "requisito": "Completa la tua prima attività",
+      "scifi": {
+        "descrizione": "Il tuo viaggio nelle stelle è appena iniziato!",
+        "titolo": "Cadetto della Flotta"
+      },
+      "segreto": false
+    },
+    "b2": {
+      "fantasy": {
+        "descrizione": "La tua maestria ha ispirato tutto il regno!",
+        "titolo": "Eroe della Contea!"
+      },
+      "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473709.png",
+      "iconBW": "https://cdn-icons-png.flaticon.com/512/4473/4473767.png",
+      "requisito": "Completa un'attività ottenendo il punteggio massimo.",
+      "scifi": {
+        "descrizione": "Hai raggiunto un livello di precisione stellare!",
+        "titolo": "Specialista Galattico"
+      },
+      "segreto": false
+    },
+    "b3": {
+      "fantasy": {
+        "descrizione": "Hai scelto il tuo aspetto per affrontare ogni avventura magica!",
+        "titolo": "Custode dell'Identità"
+      },
+      "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473698.png",
+      "iconBW": "https://cdn-icons-png.flaticon.com/512/4473/4473758.png",
+      "requisito": "Acquista un avatar dallo shop.",
+      "scifi": {
+        "descrizione": "Nuove sembianze per esplorare l'universo tecnologico!",
+        "titolo": "Prototipo Umanoide"
+      },
+      "segreto": false
+    },
+    "b4": {
+      "fantasy": {
+        "descrizione": "Hai trovato un panorama degno della tua epica storia.",
+        "titolo": "Viandante di Terre Lontane"
+      },
+      "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473611.png",
+      "iconBW": "https://cdn-icons-png.flaticon.com/512/4473/4473664.png",
+      "requisito": "Acquista uno sfondo dallo shop.",
+      "scifi": {
+        "descrizione": "Hai scoperto un nuovo sfondo per il tuo viaggio cosmico.",
+        "titolo": "Esploratore di Mondi"
+      },
+      "segreto": false
+    },
+    "b5": {
+      "fantasy": {
+        "descrizione": "Hai riempito il tuo sacco con oggetti preziosi e misteriosi!",
+        "titolo": "Collezionista di Tesori"
+      },
+      "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473606.png",
+      "iconBW": "https://cdn-icons-png.flaticon.com/512/4473/4473653.png",
+      "requisito": "Acquista tre oggetti qualsiasi nello shop.",
+      "scifi": {
+        "descrizione": "Hai raccolto gadget e strumenti di valore inestimabile!",
+        "titolo": "Tecnologo Interstellare"
+      },
+      "segreto": false
+    },
+    "b6": {
+      "fantasy": {
+        "descrizione": "Hai dimostrato un potere magico invincibile... o forse sei solo molto bravo a fingerlo?",
+        "titolo": "Grande Mago di Oz"
+      },
+      "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473719.png",
+      "scifi": {
+        "descrizione": "Hai dato prova di una suprema intelligenza artificiale... o forse hai ricevuto i giusti suggerimenti?",
+        "titolo": "Cyborg Supremo"
+      },
+      "segreto": true
+    }
+  },
+  "classi": {
+    "class1": {
+      "citta": "Termini Imerese",
+      "nome": "3D",
+      "programmate": "prog1",
+      "scuola": "Nome della scuola"
+    }
+  },
+  "programmate": {
+    "prog1": {
+      "att1": {
+        "attivazione": "2025/09/23 22:34",
+        "path": "arg0/mod1/att1",
+        "risultati": [
+          {
+            "answers": {
+              "q1": {
+                "message": "Usare la tecnologia senza esagerare e senza che diventi una dipendenza"
+              },
+              "q2": {
+                "message": "Passare troppe ore davanti ai videogiochi"
+              },
+              "q3": {
+                "message": "Perché ci aiuta a non trascurare altre cose importanti come sport e amicizie"
+              },
+              "q4": {
+                "message": "Negativa: stare sempre sui social. Positiva: mettersi un limite di tempo"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U1"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Quando so staccarmi dal telefono"
+              },
+              "q2": {
+                "message": "Guardare serie tutta la notte"
+              },
+              "q3": {
+                "message": "Per non dormire male"
+              },
+              "q4": {
+                "message": "Negativa: telefono a letto. Positiva: leggere un libro"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U2"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Avere un rapporto sano con internet"
+              },
+              "q2": {
+                "message": "Litigare nei commenti"
+              },
+              "q3": {
+                "message": "Per non farsi influenzare troppo dai social"
+              },
+              "q4": {
+                "message": "Negativa: confrontarsi con gli altri. Positiva: seguire pagine utili"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U3"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Usare la tecnologia come aiuto"
+              },
+              "q2": {
+                "message": "Non avere più tempo per gli amici"
+              },
+              "q3": {
+                "message": "Per avere tempo anche per noi stessi"
+              },
+              "q4": {
+                "message": "Negativa: controllare il telefono ogni 5 minuti. Positiva: spegnerlo mentre si studia"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U4"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Equilibrio tra tempo online e offline"
+              },
+              "q2": {
+                "message": "Essere sempre in chat"
+              },
+              "q3": {
+                "message": "Perché senza equilibrio ci si isola"
+              },
+              "q4": {
+                "message": "Negativa: usare il telefono mentre si studia. Positiva: usarlo per fare ricerche"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U5"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Benessere digitale vuol dire non esagerare con lo schermo"
+              },
+              "q2": {
+                "message": "Stare troppo sui social"
+              },
+              "q3": {
+                "message": "Perché influisce sull’umore"
+              },
+              "q4": {
+                "message": "Negativa: scroll infinito. Positiva: usare app per organizzarsi"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U6"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Sentirsi bene anche se non si è connessi"
+              },
+              "q2": {
+                "message": "Non riuscire a stare senza telefono"
+              },
+              "q3": {
+                "message": "Per non diventare dipendenti"
+              },
+              "q4": {
+                "message": "Negativa: dormire col telefono. Positiva: leggere un libro"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U7"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Usare la tecnologia per migliorare la vita"
+              },
+              "q2": {
+                "message": "Troppe notifiche"
+              },
+              "q3": {
+                "message": "Perché altrimenti non ci si concentra"
+              },
+              "q4": {
+                "message": "Negativa: avere sempre il telefono in classe. Positiva: modalità aereo"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U8"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Un equilibrio tra vita reale e digitale"
+              },
+              "q2": {
+                "message": "Ansia se non arrivano like"
+              },
+              "q3": {
+                "message": "Per non dipendere dal giudizio degli altri"
+              },
+              "q4": {
+                "message": "Negativa: controllare like. Positiva: usare i social per imparare"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U9"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Non abusare della tecnologia"
+              },
+              "q2": {
+                "message": "Navigare in siti poco sicuri"
+              },
+              "q3": {
+                "message": "Per proteggere la nostra privacy"
+              },
+              "q4": {
+                "message": "Negativa: condividere troppe info. Positiva: usare password sicure"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U10"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Usare internet senza perdere la realtà"
+              },
+              "q2": {
+                "message": "Trascurare la famiglia"
+              },
+              "q3": {
+                "message": "Perché i rapporti reali sono più importanti"
+              },
+              "q4": {
+                "message": "Negativa: telefono ai pasti. Positiva: videochiamate con amici lontani"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U11"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Un uso intelligente della tecnologia"
+              },
+              "q2": {
+                "message": "Studiare col telefono accanto"
+              },
+              "q3": {
+                "message": "Per concentrarsi meglio"
+              },
+              "q4": {
+                "message": "Negativa: distrarsi con i social. Positiva: usare app per allenarsi"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U12"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Non dipendere troppo dai dispositivi"
+              },
+              "q2": {
+                "message": "Essere sempre collegati"
+              },
+              "q3": {
+                "message": "Per avere tempo per riposare"
+              },
+              "q4": {
+                "message": "Negativa: usare il cellulare fino a tardi. Positiva: fare sport"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U13"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Stare bene con e senza internet"
+              },
+              "q2": {
+                "message": "Isolarsi dai compagni"
+              },
+              "q3": {
+                "message": "Perché i rapporti umani sono importanti"
+              },
+              "q4": {
+                "message": "Negativa: giocare online tutto il pomeriggio. Positiva: uscire con gli amici"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U14"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Equilibrio tra tecnologia e vita"
+              },
+              "q2": {
+                "message": "Restare sempre seduti"
+              },
+              "q3": {
+                "message": "Per vivere meglio"
+              },
+              "q4": {
+                "message": "Negativa: stare ore davanti al pc. Positiva: app di fitness"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U15"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Un uso che non fa male alla salute"
+              },
+              "q2": {
+                "message": "Guardare sempre video"
+              },
+              "q3": {
+                "message": "Perché la salute è importante"
+              },
+              "q4": {
+                "message": "Negativa: telefono tutto il giorno. Positiva: fare pause"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U16"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Usare la tecnologia per imparare"
+              },
+              "q2": {
+                "message": "Perdere tempo in cose inutili"
+              },
+              "q3": {
+                "message": "Per avere tempo per le passioni"
+              },
+              "q4": {
+                "message": "Negativa: stare ore su TikTok. Positiva: guardare video didattici"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U17"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Non farsi condizionare dai social"
+              },
+              "q2": {
+                "message": "Cercare sempre approvazione"
+              },
+              "q3": {
+                "message": "Per essere sicuri di sé"
+              },
+              "q4": {
+                "message": "Negativa: controllare i commenti. Positiva: limitare le notifiche"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U18"
+          },
+          {
+            "answers": {
+              "q1": {
+                "message": "Che la tecnologia ti aiuta senza stressarti"
+              },
+              "q2": {
+                "message": "Essere nervosi senza telefono"
+              },
+              "q3": {
+                "message": "Per non diventare dipendenti"
+              },
+              "q4": {
+                "message": "Negativa: notifiche appena svegli. Positiva: colazione senza cellulare"
+              }
+            },
+            "message": "Appena tutti avranno risposto, discutete assieme delle vostre idee e opinioni e riflettete!",
+            "obtainedCurrency": 15,
+            "punteggio": "0",
+            "user": "U19"
+          }
+        ]
+      },
+      "att2": {
+        "attivazione": "2025/09/23 22:35",
+        "isCompetitive": true,
+        "path": "arg0/mod2/att2",
+        "priority": 1,
+        "risultati": [
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Complimenti! Hai un rapporto molto sano con la tecnologia: sai come e quando usarla!",
+            "obtainedCurrency": 15,
+            "punteggio": 5,
+            "user": "U1"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Complimenti! Hai un rapporto molto sano con la tecnologia: sai come e quando usarla!",
+            "obtainedCurrency": 15,
+            "punteggio": 2,
+            "user": "U2"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Bene ma non benissimo! Hai un rapporto discreto con la tecnologia: a volte sai regolarti!",
+            "obtainedCurrency": 10,
+            "punteggio": -1,
+            "user": "U3"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Bene ma non benissimo! Hai un rapporto discreto con la tecnologia: a volte sai regolarti!",
+            "obtainedCurrency": 10,
+            "punteggio": -2,
+            "user": "U4"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Oh no! Il tuo rapporto con la tecnologia lascia a desiderare: sapersi regolare è importante!",
+            "obtainedCurrency": 10,
+            "punteggio": -10,
+            "user": "U5"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Complimenti! Hai un rapporto molto sano con la tecnologia: sai come e quando usarla!",
+            "obtainedCurrency": 15,
+            "punteggio": 1,
+            "user": "U6"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Bene ma non benissimo! Hai un rapporto discreto con la tecnologia: a volte sai regolarti!",
+            "obtainedCurrency": 10,
+            "punteggio": -3,
+            "user": "U7"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Bene ma non benissimo! Hai un rapporto discreto con la tecnologia: a volte sai regolarti!",
+            "obtainedCurrency": 10,
+            "punteggio": -4,
+            "user": "U8"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Complimenti! Hai un rapporto molto sano con la tecnologia: sai come e quando usarla!",
+            "obtainedCurrency": 15,
+            "punteggio": 0,
+            "user": "U9"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Bene ma non benissimo! Hai un rapporto discreto con la tecnologia: a volte sai regolarti!",
+            "obtainedCurrency": 10,
+            "punteggio": -2,
+            "user": "U10"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Complimenti! Hai un rapporto molto sano con la tecnologia: sai come e quando usarla!",
+            "obtainedCurrency": 15,
+            "punteggio": 1,
+            "user": "U11"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Oh no! Il tuo rapporto con la tecnologia lascia a desiderare: sapersi regolare è importante!",
+            "obtainedCurrency": 10,
+            "punteggio": -7,
+            "user": "U12"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Bene ma non benissimo! Hai un rapporto discreto con la tecnologia: a volte sai regolarti!",
+            "obtainedCurrency": 10,
+            "punteggio": -3,
+            "user": "U13"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Complimenti! Hai un rapporto molto sano con la tecnologia: sai come e quando usarla!",
+            "obtainedCurrency": 15,
+            "punteggio": 2,
+            "user": "U14"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Bene ma non benissimo! Hai un rapporto discreto con la tecnologia: a volte sai regolarti!",
+            "obtainedCurrency": 10,
+            "punteggio": -1,
+            "user": "U15"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Oh no! Il tuo rapporto con la tecnologia lascia a desiderare: sapersi regolare è importante!",
+            "obtainedCurrency": 10,
+            "punteggio": -6,
+            "user": "U16"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Bene ma non benissimo! Hai un rapporto discreto con la tecnologia: a volte sai regolarti!",
+            "obtainedCurrency": 10,
+            "punteggio": -4,
+            "user": "U17"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Complimenti! Hai un rapporto molto sano con la tecnologia: sai come e quando usarla!",
+            "obtainedCurrency": 15,
+            "punteggio": 0,
+            "user": "U18"
+          },
+          {
+            "answers": [
+              "test"
+            ],
+            "message": "Bene ma non benissimo! Hai un rapporto discreto con la tecnologia: a volte sai regolarti!",
+            "obtainedCurrency": 10,
+            "punteggio": -2,
+            "user": "U19"
+          }
+        ]
+      },
+      "att3": {
+        "attivazione": "2025/09/23 22:36",
+        "isCompetitive": false,
+        "path": "arg0/mod3/att2",
+        "priority": 1,
+        "risultati": [
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 08:15:12",
+                "timer": 25,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 09:02:33",
+                "timer": 15,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 14:45:10",
+                "timer": 30,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 19:12:54",
+                "timer": 20,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U1"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 10:05:44",
+                "timer": 10,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 16:21:19",
+                "timer": 35,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U2"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 07:58:01",
+                "timer": 20,
+                "tipoAlbero": "danneggiato"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U3"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 09:32:21",
+                "timer": 40,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 12:14:03",
+                "timer": 15,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 15:47:50",
+                "timer": 25,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 20:10:15",
+                "timer": 30,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 21:55:43",
+                "timer": 10,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 22:40:11",
+                "timer": 18,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U4"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 11:23:08",
+                "timer": 12,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 17:02:41",
+                "timer": 22,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 20:31:59",
+                "timer": 35,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U5"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 08:10:30",
+                "timer": 15,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 13:55:12",
+                "timer": 25,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U6"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 09:20:44",
+                "timer": 28,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 14:15:02",
+                "timer": 45,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 19:40:27",
+                "timer": 30,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 21:02:11",
+                "timer": 20,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 22:15:54",
+                "timer": 12,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U7"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 07:40:00",
+                "timer": 10,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U8"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 08:25:19",
+                "timer": 20,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 11:33:22",
+                "timer": 15,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 15:44:01",
+                "timer": 30,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 18:12:47",
+                "timer": 18,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 20:55:16",
+                "timer": 25,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 22:45:33",
+                "timer": 35,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 23:50:10",
+                "timer": 12,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U9"
+          },
+          {
+            "obtainedCurrency": 15,
+            "user": "U10"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 10:00:00",
+                "timer": 30,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 12:45:25",
+                "timer": 20,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 15:55:48",
+                "timer": 25,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 20:10:10",
+                "timer": 18,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U11"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 09:15:34",
+                "timer": 22,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 13:20:50",
+                "timer": 40,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 16:44:22",
+                "timer": 30,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 19:59:45",
+                "timer": 25,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 22:33:18",
+                "timer": 15,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U12"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 08:10:00",
+                "timer": 10,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 12:25:14",
+                "timer": 20,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 18:32:40",
+                "timer": 35,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U13"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 10:12:55",
+                "timer": 25,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 15:22:33",
+                "timer": 30,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 20:30:10",
+                "timer": 45,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 22:50:40",
+                "timer": 12,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 23:40:05",
+                "timer": 18,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U14"
+          },
+          {
+            "obtainedCurrency": 15,
+            "user": "U15"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 09:55:00",
+                "timer": 30,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 13:05:23",
+                "timer": 15,
+                "tipoAlbero": "danneggiato"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U16"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 11:40:50",
+                "timer": 20,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 14:33:15",
+                "timer": 25,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 19:20:47",
+                "timer": 30,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 21:15:59",
+                "timer": 12,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 23:05:12",
+                "timer": 15,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 23:50:01",
+                "timer": 10,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U17"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 08:50:40",
+                "timer": 20,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 12:10:22",
+                "timer": 18,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 16:33:33",
+                "timer": 25,
+                "tipoAlbero": "sano"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U18"
+          },
+          {
+            "foresta": [
+              {
+                "data": "2025/09/24 09:00:10",
+                "timer": 30,
+                "tipoAlbero": "danneggiato"
+              },
+              {
+                "data": "2025/09/24 14:42:28",
+                "timer": 20,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 18:22:50",
+                "timer": 40,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 21:48:03",
+                "timer": 12,
+                "tipoAlbero": "sano"
+              },
+              {
+                "data": "2025/09/24 23:30:44",
+                "timer": 15,
+                "tipoAlbero": "danneggiato"
+              }
+            ],
+            "obtainedCurrency": 15,
+            "user": "U19"
+          }
+        ]
+      },
+      "hasSeenClassroomTutorial": true,
+      "hasSeenPlanningTutorial": true
+    }
+  },
+  "shop": {
+    "avatar": [
+      {
+        "prezzo": 0,
+        "source": "https://cdn-icons-png.flaticon.com/512/4869/4869736.png"
+      },
+      {
+        "prezzo": 0,
+        "source": "https://cdn-icons-png.flaticon.com/512/4869/4869745.png"
+      },
+      {
+        "prezzo": 10,
+        "source": "https://cdn-icons-png.flaticon.com/512/3530/3530981.png",
+        "tailored": "fantasy"
+      },
+      {
+        "prezzo": 10,
+        "source": "https://cdn-icons-png.flaticon.com/512/3530/3530292.png",
+        "tailored": "fantasy"
+      },
+      {
+        "prezzo": 10,
+        "source": "https://cdn-icons-png.flaticon.com/512/5039/5039273.png",
+        "tailored": "scifi"
+      },
+      {
+        "prezzo": 10,
+        "source": "https://cdn-icons-png.flaticon.com/512/6889/6889301.png",
+        "tailored": "scifi"
+      },
+      {
+        "prezzo": 10,
+        "source": "https://cdn-icons-png.flaticon.com/512/4815/4815207.png"
+      },
+      {
+        "prezzo": 10,
+        "source": "https://cdn-icons-png.flaticon.com/512/9043/9043529.png"
+      },
+      {
+        "prezzo": 15,
+        "source": "https://cdn-icons-png.flaticon.com/512/3530/3530372.png",
+        "tailored": "fantasy"
+      },
+      {
+        "prezzo": 15,
+        "source": "https://cdn-icons-png.flaticon.com/512/3529/3529959.png",
+        "tailored": "scifi"
+      },
+      {
+        "prezzo": 15,
+        "source": "https://cdn-icons-png.flaticon.com/512/5039/5039258.png"
+      },
+      {
+        "prezzo": 15,
+        "source": "https://cdn-icons-png.flaticon.com/512/3530/3530247.png"
+      },
+      {
+        "prezzo": 20,
+        "requiredBadge": "b3",
+        "source": "https://cdn-icons-png.flaticon.com/512/5039/5039312.png",
+        "tailored": "fantasy"
+      },
+      {
+        "prezzo": 20,
+        "requiredBadge": "b3",
+        "source": "https://cdn-icons-png.flaticon.com/512/5039/5039308.png",
+        "tailored": "fantasy"
+      },
+      {
+        "prezzo": 20,
+        "requiredBadge": "b3",
+        "source": "https://cdn-icons-png.flaticon.com/512/5039/5039284.png",
+        "tailored": "scifi"
+      },
+      {
+        "prezzo": 20,
+        "requiredBadge": "b3",
+        "source": "https://cdn-icons-png.flaticon.com/512/3530/3530682.png",
+        "tailored": "scifi"
+      },
+      {
+        "prezzo": 20,
+        "requiredBadge": "b3",
+        "source": "https://cdn-icons-png.flaticon.com/512/3530/3530054.png"
+      },
+      {
+        "prezzo": 25,
+        "requiredBadge": "b3",
+        "source": "https://cdn-icons-png.flaticon.com/512/3530/3530547.png",
+        "tailored": "fantasy"
+      },
+      {
+        "prezzo": 25,
+        "requiredBadge": "b3",
+        "source": "https://cdn-icons-png.flaticon.com/512/5039/5039320.png",
+        "tailored": "scifi"
+      },
+      {
+        "prezzo": 25,
+        "requiredBadge": "b3",
+        "source": "https://cdn-icons-png.flaticon.com/512/3468/3468124.png"
+      }
+    ],
+    "sfondi": [
+      {
+        "prezzo": 0,
+        "source": "https://static.vecteezy.com/system/resources/previews/019/887/657/non_2x/simple-monochrome-lines-background-free-vector.jpg"
+      },
+      {
+        "prezzo": 10,
+        "source": "https://static.vecteezy.com/system/resources/previews/022/313/713/non_2x/red-wavy-gradient-color-background-banner-free-vector.jpg"
+      },
+      {
+        "prezzo": 10,
+        "source": "https://static.vecteezy.com/system/resources/previews/006/623/587/non_2x/flat-design-colorful-comics-background-free-vector.jpg"
+      },
+      {
+        "prezzo": 15,
+        "source": "https://static.vecteezy.com/system/resources/previews/053/132/239/non_2x/fantasy-winter-landscape-with-northern-light-as-christmas-wallpaper-background-free-vector.jpg",
+        "tailored": "fantasy"
+      },
+      {
+        "prezzo": 15,
+        "source": "https://static.vecteezy.com/system/resources/previews/020/457/671/non_2x/colorful-gradient-cosmic-background-free-vector.jpg",
+        "tailored": "scifi"
+      },
+      {
+        "prezzo": 15,
+        "source": "https://static.vecteezy.com/system/resources/previews/018/927/321/non_2x/blue-halftone-element-with-bolt-shape-background-with-comic-style-poster-free-vector.jpg"
+      },
+      {
+        "prezzo": 20,
+        "requiredBadge": "b4",
+        "source": "https://static.vecteezy.com/system/resources/previews/021/120/034/non_2x/comic-explosion-with-wow-text-banner-background-free-vector.jpg"
+      },
+      {
+        "prezzo": 20,
+        "requiredBadge": "b4",
+        "source": "https://static.vecteezy.com/system/resources/previews/001/060/223/non_2x/rocket-is-flying-in-galaxy-space-of-the-universe-vector.jpg"
+      }
+    ]
+  },
+  "utenti": {
+    "EK2do9cIiVZbNnhHaFRILonCPvj1": {
+      "avatarComprati": [0, 1],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Rossi",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/019/887/657/non_2x/simple-monochrome-lines-background-free-vector.jpg",
+      "nome": "Mario",
+      "propic": "https://cdn-icons-png.flaticon.com/512/4869/4869736.png",
+      "punti": 20,
+      "ruolo": "studente",
+      "sfondiComprati": [0],
+      "tailored": "fantasy",
+      "username": "mariorossi@mail.it"
+    },
+    "JgIrPIAA8gSOrRpQUv2hSdHCTap1": {
+      "classe": "class1",
+      "cognome": "Bianchi",
+      "nome": "Maria",
+      "ruolo": "docente"
+    },
+    "U1": {
+      "avatarComprati": [0, 6],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Verdi",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/018/927/321/non_2x/blue-halftone-element-with-bolt-shape-background-with-comic-style-poster-free-vector.jpg",
+      "nome": "Giulia",
+      "propic": "https://cdn-icons-png.flaticon.com/512/4815/4815207.png",
+      "punti": 120,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 5],
+      "tailored": "fantasy",
+      "username": "giuliaverdi@mail.it"
+    },
+    "U2": {
+      "avatarComprati": [0, 10],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Russo",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/020/457/671/non_2x/colorful-gradient-cosmic-background-free-vector.jpg",
+      "nome": "Luca",
+      "propic": "https://cdn-icons-png.flaticon.com/512/5039/5039258.png",
+      "punti": 260,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 4],
+      "tailored": "scifi",
+      "username": "lucarusso@mail.it"
+    },
+    "U3": {
+      "avatarComprati": [1, 7],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Galli",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/022/313/713/non_2x/red-wavy-gradient-color-background-banner-free-vector.jpg",
+      "nome": "Chiara",
+      "propic": "https://cdn-icons-png.flaticon.com/512/9043/9043529.png",
+      "punti": 180,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 1],
+      "tailored": "fantasy",
+      "username": "chiaragalli@mail.it"
+    },
+    "U4": {
+      "avatarComprati": [0, 5],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Neri",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/020/457/671/non_2x/colorful-gradient-cosmic-background-free-vector.jpg",
+      "nome": "Matteo",
+      "propic": "https://cdn-icons-png.flaticon.com/512/6889/6889301.png",
+      "punti": 310,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 4],
+      "tailored": "scifi",
+      "username": "matteoneri@mail.it"
+    },
+    "U5": {
+      "avatarComprati": [0, 11],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Conti",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/018/927/321/non_2x/blue-halftone-element-with-bolt-shape-background-with-comic-style-poster-free-vector.jpg",
+      "nome": "Sara",
+      "propic": "https://cdn-icons-png.flaticon.com/512/3530/3530247.png",
+      "punti": 95,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 5],
+      "tailored": "fantasy",
+      "username": "saraconti@mail.it"
+    },
+    "U6": {
+      "avatarComprati": [1, 4],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Ferrari",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/020/457/671/non_2x/colorful-gradient-cosmic-background-free-vector.jpg",
+      "nome": "Andrea",
+      "propic": "https://cdn-icons-png.flaticon.com/512/5039/5039273.png",
+      "punti": 270,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 4],
+      "tailored": "scifi",
+      "username": "andreaferrari@mail.it"
+    },
+    "U7": {
+      "avatarComprati": [0, 6],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Marchetti",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/022/313/713/non_2x/red-wavy-gradient-color-background-banner-free-vector.jpg",
+      "nome": "Elisa",
+      "propic": "https://cdn-icons-png.flaticon.com/512/4815/4815207.png",
+      "punti": 150,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 1],
+      "tailored": "fantasy",
+      "username": "elisamarchetti@mail.it"
+    },
+    "U8": {
+      "avatarComprati": [0, 9],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Romano",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/006/623/587/non_2x/flat-design-colorful-comics-background-free-vector.jpg",
+      "nome": "Davide",
+      "propic": "https://cdn-icons-png.flaticon.com/512/3529/3529959.png",
+      "punti": 340,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 2],
+      "tailored": "scifi",
+      "username": "davideromano@mail.it"
+    },
+    "U9": {
+      "avatarComprati": [1, 7],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Moretti",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/018/927/321/non_2x/blue-halftone-element-with-bolt-shape-background-with-comic-style-poster-free-vector.jpg",
+      "nome": "Francesca",
+      "propic": "https://cdn-icons-png.flaticon.com/512/9043/9043529.png",
+      "punti": 210,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 5],
+      "tailored": "fantasy",
+      "username": "francescamoretti@mail.it"
+    },
+    "U10": {
+      "avatarComprati": [0, 5],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Barbieri",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/020/457/671/non_2x/colorful-gradient-cosmic-background-free-vector.jpg",
+      "nome": "Stefano",
+      "propic": "https://cdn-icons-png.flaticon.com/512/6889/6889301.png",
+      "punti": 400,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 4],
+      "tailored": "scifi",
+      "username": "stefanobarbieri@mail.it"
+    },
+    "U11": {
+      "avatarComprati": [0, 11],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Colombo",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/022/313/713/non_2x/red-wavy-gradient-color-background-banner-free-vector.jpg",
+      "nome": "Alessia",
+      "propic": "https://cdn-icons-png.flaticon.com/512/3530/3530247.png",
+      "punti": 130,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 1],
+      "tailored": "fantasy",
+      "username": "alessiacolombo@mail.it"
+    },
+    "U12": {
+      "avatarComprati": [0, 4],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "De Luca",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/020/457/671/non_2x/colorful-gradient-cosmic-background-free-vector.jpg",
+      "nome": "Riccardo",
+      "propic": "https://cdn-icons-png.flaticon.com/512/5039/5039273.png",
+      "punti": 280,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 4],
+      "tailored": "scifi",
+      "username": "riccardodeluca@mail.it"
+    },
+    "U13": {
+      "avatarComprati": [0, 6],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Giordano",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/018/927/321/non_2x/blue-halftone-element-with-bolt-shape-background-with-comic-style-poster-free-vector.jpg",
+      "nome": "Martina",
+      "propic": "https://cdn-icons-png.flaticon.com/512/4815/4815207.png",
+      "punti": 160,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 5],
+      "tailored": "fantasy",
+      "username": "martinagiordano@mail.it"
+    },
+    "U14": {
+      "avatarComprati": [0, 9],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Rizzo",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/006/623/587/non_2x/flat-design-colorful-comics-background-free-vector.jpg",
+      "nome": "Simone",
+      "propic": "https://cdn-icons-png.flaticon.com/512/3529/3529959.png",
+      "punti": 305,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 2],
+      "tailored": "scifi",
+      "username": "simonerizzo@mail.it"
+    },
+    "U15": {
+      "avatarComprati": [1, 7],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Cattaneo",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/018/927/321/non_2x/blue-halftone-element-with-bolt-shape-background-with-comic-style-poster-free-vector.jpg",
+      "nome": "Elena",
+      "propic": "https://cdn-icons-png.flaticon.com/512/9043/9043529.png",
+      "punti": 175,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 5],
+      "tailored": "fantasy",
+      "username": "elenacattaneo@mail.it"
+    },
+    "U16": {
+      "avatarComprati": [0, 5],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Leoni",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/020/457/671/non_2x/colorful-gradient-cosmic-background-free-vector.jpg",
+      "nome": "Tommaso",
+      "propic": "https://cdn-icons-png.flaticon.com/512/6889/6889301.png",
+      "punti": 360,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 4],
+      "tailored": "scifi",
+      "username": "tommasoleoni@mail.it"
+    },
+    "U17": {
+      "avatarComprati": [0, 11],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Vitale",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/022/313/713/non_2x/red-wavy-gradient-color-background-banner-free-vector.jpg",
+      "nome": "Ilaria",
+      "propic": "https://cdn-icons-png.flaticon.com/512/3530/3530247.png",
+      "punti": 145,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 1],
+      "tailored": "fantasy",
+      "username": "ilariavitale@mail.it"
+    },
+    "U18": {
+      "avatarComprati": [0, 4],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Parisi",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/020/457/671/non_2x/colorful-gradient-cosmic-background-free-vector.jpg",
+      "nome": "Gabriele",
+      "propic": "https://cdn-icons-png.flaticon.com/512/5039/5039273.png",
+      "punti": 250,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 4],
+      "tailored": "scifi",
+      "username": "gabrieleparisi@mail.it"
+    },
+    "U19": {
+      "avatarComprati": [0, 6],
+      "badgeottenuti": ["nobadge"],
+      "classe": "class1",
+      "cognome": "Serra",
+      "coverpic": "https://static.vecteezy.com/system/resources/previews/018/927/321/non_2x/blue-halftone-element-with-bolt-shape-background-with-comic-style-poster-free-vector.jpg",
+      "nome": "Beatrice",
+      "propic": "https://cdn-icons-png.flaticon.com/512/4815/4815207.png",
+      "punti": 200,
+      "ruolo": "studente",
+      "sfondiComprati": [0, 5],
+      "tailored": "fantasy",
+      "username": "beatriceserra@mail.it"
+    }
+  }
+}

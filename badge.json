@@ -1,0 +1,84 @@
+{
+  "b1": {
+    "fantasy": {
+      "descrizione": "Hai compiuto il primo passo verso l'epica leggenda!",
+      "titolo": "Apprendista del Regno"
+    },
+    "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473454.png",
+    "iconBW": "https://cdn-icons-png.flaticon.com/512/4473/4473474.png",
+    "requisito": "Completa la tua prima attività",
+    "scifi": {
+      "descrizione": "Il tuo viaggio nelle stelle è appena iniziato!",
+      "titolo": "Cadetto della Flotta"
+    },
+    "segreto": false
+  },
+  "b2": {
+    "fantasy": {
+      "descrizione": "La tua maestria ha ispirato tutto il regno!",
+      "titolo": "Eroe della Contea!"
+    },
+    "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473709.png",
+    "iconBW": "https://cdn-icons-png.flaticon.com/512/4473/4473767.png",
+    "requisito": "Completa un'attività ottenendo il punteggio massimo.",
+    "scifi": {
+      "descrizione": "Hai raggiunto un livello di precisione stellare!",
+      "titolo": "Specialista Galattico"
+    },
+    "segreto": false
+  },
+  "b3": {
+    "fantasy": {
+      "descrizione": "Hai scelto il tuo aspetto per affrontare ogni avventura magica!",
+      "titolo": "Custode dell'Identità"
+    },
+    "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473698.png",
+    "iconBW": "https://cdn-icons-png.flaticon.com/512/4473/4473758.png",
+    "requisito": "Acquista un avatar dallo shop.",
+    "scifi": {
+      "descrizione": "Nuove sembianze per esplorare l'universo tecnologico!",
+      "titolo": "Prototipo Umanoide"
+    },
+    "segreto": false
+  },
+  "b4": {
+    "fantasy": {
+      "descrizione": "Hai trovato un panorama degno della tua epica storia.",
+      "titolo": "Viandante di Terre Lontane"
+    },
+    "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473611.png",
+    "iconBW": "https://cdn-icons-png.flaticon.com/512/4473/4473664.png",
+    "requisito": "Acquista uno sfondo dallo shop.",
+    "scifi": {
+      "descrizione": "Hai scoperto un nuovo sfondo per il tuo viaggio cosmico.",
+      "titolo": "Esploratore di Mondi"
+    },
+    "segreto": false
+  },
+  "b5": {
+    "fantasy": {
+      "descrizione": "Hai riempito il tuo sacco con oggetti preziosi e misteriosi!",
+      "titolo": "Collezionista di Tesori"
+    },
+    "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473606.png",
+    "iconBW": "https://cdn-icons-png.flaticon.com/512/4473/4473653.png",
+    "requisito": "Acquista tre oggetti qualsiasi nello shop.",
+    "scifi": {
+      "descrizione": "Hai raccolto gadget e strumenti di valore inestimabile!",
+      "titolo": "Tecnologo Interstellare"
+    },
+    "segreto": false
+  },
+  "b6": {
+    "fantasy": {
+      "descrizione": "Hai dimostrato un potere magico invincibile... o forse sei solo molto bravo a fingerlo?",
+      "titolo": "Grande Mago di Oz"
+    },
+    "icon": "https://cdn-icons-png.flaticon.com/512/4473/4473719.png",
+    "scifi": {
+      "descrizione": "Hai dato prova di una suprema intelligenza artificiale... o forse hai ricevuto i giusti suggerimenti?",
+      "titolo": "Cyborg Supremo"
+    },
+    "segreto": true
+  }
+}

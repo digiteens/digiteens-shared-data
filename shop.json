@@ -1,0 +1,142 @@
+{
+  "avatar": [
+    {
+      "prezzo": 0,
+      "source": "https://cdn-icons-png.flaticon.com/512/4869/4869736.png"
+    },
+    {
+      "prezzo": 0,
+      "source": "https://cdn-icons-png.flaticon.com/512/4869/4869745.png"
+    },
+    {
+      "prezzo": 10,
+      "source": "https://cdn-icons-png.flaticon.com/512/3530/3530981.png",
+      "tailored": "fantasy"
+    },
+    {
+      "prezzo": 10,
+      "source": "https://cdn-icons-png.flaticon.com/512/3530/3530292.png",
+      "tailored": "fantasy"
+    },
+    {
+      "prezzo": 10,
+      "source": "https://cdn-icons-png.flaticon.com/512/5039/5039273.png",
+      "tailored": "scifi"
+    },
+    {
+      "prezzo": 10,
+      "source": "https://cdn-icons-png.flaticon.com/512/6889/6889301.png",
+      "tailored": "scifi"
+    },
+    {
+      "prezzo": 10,
+      "source": "https://cdn-icons-png.flaticon.com/512/4815/4815207.png"
+    },
+    {
+      "prezzo": 10,
+      "source": "https://cdn-icons-png.flaticon.com/512/9043/9043529.png"
+    },
+    {
+      "prezzo": 15,
+      "source": "https://cdn-icons-png.flaticon.com/512/3530/3530372.png",
+      "tailored": "fantasy"
+    },
+    {
+      "prezzo": 15,
+      "source": "https://cdn-icons-png.flaticon.com/512/3529/3529959.png",
+      "tailored": "scifi"
+    },
+    {
+      "prezzo": 15,
+      "source": "https://cdn-icons-png.flaticon.com/512/5039/5039258.png"
+    },
+    {
+      "prezzo": 15,
+      "source": "https://cdn-icons-png.flaticon.com/512/3530/3530247.png"
+    },
+    {
+      "prezzo": 20,
+      "source": "https://cdn-icons-png.flaticon.com/512/5039/5039312.png",
+      "tailored": "fantasy",
+      "requiredBadge": "b3"
+    },
+    {
+      "prezzo": 20,
+      "source": "https://cdn-icons-png.flaticon.com/512/5039/5039308.png",
+      "tailored": "fantasy",
+      "requiredBadge": "b3"
+    },
+    {
+      "prezzo": 20,
+      "source": "https://cdn-icons-png.flaticon.com/512/5039/5039284.png",
+      "tailored": "scifi",
+      "requiredBadge": "b3"
+    },
+    {
+      "prezzo": 20,
+      "source": "https://cdn-icons-png.flaticon.com/512/3530/3530682.png",
+      "tailored": "scifi",
+      "requiredBadge": "b3"
+    },
+    {
+      "prezzo": 20,
+      "source": "https://cdn-icons-png.flaticon.com/512/3530/3530054.png",
+      "requiredBadge": "b3"
+    },
+    {
+      "prezzo": 25,
+      "source": "https://cdn-icons-png.flaticon.com/512/3530/3530547.png",
+      "tailored": "fantasy",
+      "requiredBadge": "b3"
+    },
+    {
+      "prezzo": 25,
+      "source": "https://cdn-icons-png.flaticon.com/512/5039/5039320.png",
+      "tailored": "scifi",
+      "requiredBadge": "b3"
+    },
+    {
+      "prezzo": 25,
+      "source": "https://cdn-icons-png.flaticon.com/512/3468/3468124.png",
+      "requiredBadge": "b3"
+    }
+  ],
+  "sfondi": [
+    {
+      "prezzo": 0,
+      "source": "https://static.vecteezy.com/system/resources/previews/019/887/657/non_2x/simple-monochrome-lines-background-free-vector.jpg"
+    },
+    {
+      "prezzo": 10,
+      "source": "https://static.vecteezy.com/system/resources/previews/022/313/713/non_2x/red-wavy-gradient-color-background-banner-free-vector.jpg"
+    },
+    {
+      "prezzo": 10,
+      "source": "https://static.vecteezy.com/system/resources/previews/006/623/587/non_2x/flat-design-colorful-comics-background-free-vector.jpg"
+    },
+    {
+      "prezzo": 15,
+      "source": "https://static.vecteezy.com/system/resources/previews/053/132/239/non_2x/fantasy-winter-landscape-with-northern-light-as-christmas-wallpaper-background-free-vector.jpg",
+      "tailored": "fantasy"
+    },
+    {
+      "prezzo": 15,
+      "source": "https://static.vecteezy.com/system/resources/previews/020/457/671/non_2x/colorful-gradient-cosmic-background-free-vector.jpg",
+      "tailored": "scifi"
+    },
+    {
+      "prezzo": 15,
+      "source": "https://static.vecteezy.com/system/resources/previews/018/927/321/non_2x/blue-halftone-element-with-bolt-shape-background-with-comic-style-poster-free-vector.jpg"
+    },
+    {
+      "prezzo": 20,
+      "source": "https://static.vecteezy.com/system/resources/previews/021/120/034/non_2x/comic-explosion-with-wow-text-banner-background-free-vector.jpg",
+      "requiredBadge": "b4"
+    },
+    {
+      "prezzo": 20,
+      "source": "https://static.vecteezy.com/system/resources/previews/001/060/223/non_2x/rocket-is-flying-in-galaxy-space-of-the-universe-vector.jpg",
+      "requiredBadge": "b4"
+    }
+  ]
+}
